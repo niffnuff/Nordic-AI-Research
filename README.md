@@ -6,9 +6,10 @@ What changes when we swap a model, merge its weights or rewrite a prompt? We pub
 
 | Study | Sample | Main result |
 |---|---|---|
+| [NAR-002 · When a fix disappears under a control](reports/002-negative-results.md) | [60 observations and controls](reports/002-register.md) | A whitespace token reproduced 4/4 apparent fixes. Overall filtering hid 13/16 examples of reciprocal interaction in one recipe. |
 | [NAR-001 · Equal-weight blends](reports/001-equal-weight-blends.md) | 8 scenes × 4 seeds × 4 variants | Fable × Qwen reached the required ending more often (11/12 vs 7/12). Fewer complete outputs passed (9/32 vs 11/32). |
 
-[Aggregate measurements](data/comparison-001.json) · [Evidence fingerprints](data/provenance-001.json)
+[NAR-002 data](data/negative-results-002.json) · [NAR-001 measurements](data/comparison-001.json) · [Evidence fingerprints](data/provenance-001.json)
 
 ## Methods and tools
 
@@ -30,4 +31,4 @@ Model merges and layer transfers, model migration, prompt sensitivity, image and
 
 ## Publication scope
 
-Reports distinguish observations from interpretations. NAR-001 withholds private inputs, generated passages, model weights, generation code and raw logs. Its aggregate results are available for inspection, with limits on independent replication explained in the report.
+Reports distinguish observations from interpretations. Both studies withhold private inputs, generated passages, model weights, generation code and raw logs. Each report explains its limits on independent replication.
