@@ -1,13 +1,33 @@
 # Nordic AI Research
 
-Evidence-backed reports from practical AI experiments, beginning with model blending and source-constrained text generation evaluated on Vast infrastructure.
+What changes when we swap a model, merge its weights or rewrite a prompt? We publish practical comparisons, including failed experiments and trade-offs that a single score can hide.
 
-## First report
+## Research journal
 
-[Equal-weight model blends: a bounded 128-output comparison](reports/001-equal-weight-blends.md) compares Fable, Deckard, and two 50/50 weight blends. Fable passed 11/32 whole-output checks; each blend passed 9/32. A better exact-ending score did not translate into better overall acceptance.
+| Study | Sample | Main result |
+|---|---|---|
+| [NAR-001 · Equal-weight blends](reports/001-equal-weight-blends.md) | 8 scenes × 4 seeds × 4 variants | Fable × Qwen reached the required ending more often (11/12 vs 7/12). Fewer complete outputs passed (9/32 vs 11/32). |
 
-[Aggregate measurements](data/comparison-001.json) and [evidence fingerprints](data/provenance-001.json) accompany the report.
+[Aggregate measurements](data/comparison-001.json) · [Evidence fingerprints](data/provenance-001.json)
+
+## Methods and tools
+
+Use the [study template](docs/study-template.md) to record the hypothesis, controls, exclusions and limitations. The [paired comparison tool](tools/paired.py) counts gains and regressions on matched trials. A model can fix five cases and break five others without changing its total score.
+
+Run these commands from the repository root with Python 3.9 or later. No third-party packages are required.
+
+```sh
+python3 tools/paired.py              # CSV format and synthetic example
+python3 tools/paired.py scores.csv   # Supply your own matched scores
+python3 -m unittest discover -s tools
+```
+
+NAR-001 publishes aggregate counts only. The paired tool needs individual scores and cannot reconstruct them from those totals.
+
+## Planned coverage
+
+Model merges and layer transfers, model migration, prompt sensitivity, image and video comparisons, and research agents. Each published study will appear in the journal above.
 
 ## Publication scope
 
-Reports separate measurements, interpretations, and unknowns. Counts retain their denominators and evaluation limits. This repository publishes aggregate findings; the underlying private materials are not distributed. It is not a reproducible benchmark release. No weights, implementation, prompts, generated passages, or raw execution logs are included.
+Reports distinguish observations from interpretations. NAR-001 withholds private inputs, generated passages, model weights, generation code and raw logs. Its aggregate results are available for inspection, with limits on independent replication explained in the report.
