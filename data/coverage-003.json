@@ -1,0 +1,153 @@
+{
+  "report_id": "NAR-003-S1",
+  "date": "2026-12-20",
+  "inventory": {
+    "previous_distinct_result_file_hashes": 1260,
+    "additional_distinct_result_file_hashes": 1818,
+    "union_distinct_result_file_hashes": 3078,
+    "schemas_in_additions": 228,
+    "zip_archives_examined": 29,
+    "large_binary_entries_crc_checked": 6,
+    "archive_cutoff": "V2388",
+    "large_entries_bytes": 247926098,
+    "additional_files_by_family": {
+      "generation_wrappers": 875,
+      "execution_receipts": 108,
+      "retrieval_probes": 31,
+      "graft_validation": 178,
+      "coordinator_evaluations": 46,
+      "training_and_other_diagnostics": 580
+    },
+    "matching_input_pairs": 201,
+    "pairs_starting_after_V2249": 91,
+    "matching_fields": 7
+  },
+  "first_draft_snapshot": {
+    "attempts": 1858,
+    "done": 1808,
+    "failed": 50,
+    "without_linked_result": {
+      "done": 9,
+      "failed": 50
+    },
+    "replayed_unchanged": 1858,
+    "replay_writes": 0,
+    "replay_errors": 0
+  },
+  "comparison": {
+    "arms": [
+      "V2387",
+      "V2388"
+    ],
+    "matched_inputs": 26,
+    "paired_rows": 26,
+    "token_cap_hits": [
+      0,
+      0
+    ],
+    "different_output_token_counts": 10,
+    "different_intervention_counts": 4,
+    "quality_assessed": false
+  },
+  "sample": [
+    {
+      "arms": [
+        "V2249",
+        "V2250"
+      ],
+      "rows": 32,
+      "matched_rows": 32,
+      "text_changed": 10,
+      "explicit_cap_hits": [
+        0,
+        0
+      ]
+    },
+    {
+      "arms": [
+        "V2253",
+        "V2254"
+      ],
+      "rows": 12,
+      "matched_rows": 12,
+      "text_changed": 12,
+      "explicit_cap_hits": [
+        0,
+        0
+      ]
+    },
+    {
+      "arms": [
+        "V2357",
+        "V2358"
+      ],
+      "rows": 12,
+      "matched_rows": 12,
+      "text_changed": 0,
+      "explicit_cap_hits": [
+        0,
+        0
+      ]
+    },
+    {
+      "arms": [
+        "V2368",
+        "V2369"
+      ],
+      "rows": 12,
+      "matched_rows": 12,
+      "text_changed": 1,
+      "explicit_cap_hits": [
+        0,
+        0
+      ],
+      "intervention_count_changed": 12
+    },
+    {
+      "arms": [
+        "V2387",
+        "V2388"
+      ],
+      "rows": 26,
+      "matched_rows": 26,
+      "text_changed": 10,
+      "explicit_cap_hits": [
+        0,
+        0
+      ]
+    }
+  ],
+  "acceptance_fields": {
+    "order": [
+      "false",
+      "present"
+    ],
+    "quality": [
+      723,
+      723
+    ],
+    "learning": [
+      267,
+      267
+    ],
+    "architecture": [
+      56,
+      56
+    ]
+  },
+  "decision_review": {
+    "directories": 876,
+    "files": 337,
+    "execute_and_unresolved": 337
+  },
+  "follow_up": {
+    "recovered": 4,
+    "unmatched": 55,
+    "unmatched_done": 5,
+    "unmatched_failed": 50,
+    "live_record": "V2389",
+    "replayed_unchanged": 1859,
+    "replay_writes": 0,
+    "replay_errors": 0
+  }
+}
