@@ -12,6 +12,8 @@ What changes when we swap a model, merge its weights or rewrite a prompt? We pub
 
 [NAR-002 data](data/negative-results-002.json) · [NAR-001 measurements](data/comparison-001.json) · [Evidence fingerprints](data/provenance-001.json)
 
+[Archive supplement](reports/003-coverage.md) · [Inventory and five matched comparisons](data/coverage-003.json)
+
 ## Methods and tools
 
 See [how we review experiments for publication](docs/publication-review.md) for counting rules and examples. Use the [study template](docs/study-template.md) to record the hypothesis, controls, exclusions and limitations. The [paired comparison tool](tools/paired.py) counts gains and regressions on matched trials. A model can fix five cases and break five others without changing its total score.
