@@ -1,0 +1,76 @@
+{
+  "report_id": "NAR-001",
+  "published": "2026-12-20",
+  "assessment": "archived single-assessor judgments; counts recomputed, not independently regraded",
+  "results": [
+    {
+      "model": "Fable",
+      "experiment_ids": [
+        "V673",
+        "V729",
+        "V818"
+      ],
+      "outputs": 32,
+      "scenes": 8,
+      "accepted": 11,
+      "accepted_with_physical_chain": 8,
+      "accepted_with_reciprocal_interaction": 0,
+      "exact_endpoint": 7,
+      "endpoint_eligible": 12,
+      "token_cap_hits": 0,
+      "median_output_tokens": 269.0,
+      "median_decode_tokens_per_second": 36.89
+    },
+    {
+      "model": "Fable \u00d7 Qwen",
+      "experiment_ids": [
+        "V907",
+        "V912"
+      ],
+      "outputs": 32,
+      "scenes": 8,
+      "accepted": 9,
+      "accepted_with_physical_chain": 8,
+      "accepted_with_reciprocal_interaction": 0,
+      "exact_endpoint": 11,
+      "endpoint_eligible": 12,
+      "token_cap_hits": 1,
+      "median_output_tokens": 309.0,
+      "median_decode_tokens_per_second": 34.07
+    },
+    {
+      "model": "Deckard",
+      "experiment_ids": [
+        "V909",
+        "V913"
+      ],
+      "outputs": 32,
+      "scenes": 8,
+      "accepted": 4,
+      "accepted_with_physical_chain": 3,
+      "accepted_with_reciprocal_interaction": 0,
+      "exact_endpoint": 4,
+      "endpoint_eligible": 12,
+      "token_cap_hits": 0,
+      "median_output_tokens": 425.0,
+      "median_decode_tokens_per_second": 35.86
+    },
+    {
+      "model": "Fable \u00d7 Deckard",
+      "experiment_ids": [
+        "V916",
+        "V917"
+      ],
+      "outputs": 32,
+      "scenes": 8,
+      "accepted": 9,
+      "accepted_with_physical_chain": 6,
+      "accepted_with_reciprocal_interaction": 1,
+      "exact_endpoint": 7,
+      "endpoint_eligible": 12,
+      "token_cap_hits": 0,
+      "median_output_tokens": 335.0,
+      "median_decode_tokens_per_second": 41.16
+    }
+  ]
+}

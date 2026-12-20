@@ -1,0 +1,24 @@
+{
+  "report_id": "NAR-001",
+  "sources": [
+    {
+      "evidence_id": "E1",
+      "kind": "saved assessments, output measurements, and aggregate summary",
+      "sha256": "85d35b94e8748e473b20e25217db107a339ce18fe954cc981408346c2008272e",
+      "availability": "Private archive; not distributed"
+    },
+    {
+      "evidence_id": "E2",
+      "kind": "saved methodology, rubric, settings, and comparison",
+      "sha256": "29f839735ab0c60458502e2bd2e2e8a8ec913281cc4f1b833928aa0192cd1509",
+      "availability": "Private archive; not distributed"
+    },
+    {
+      "evidence_id": "E3",
+      "kind": "model compatibility and merge construction record",
+      "sha256": "d1a089b0f4a86717975fefbd39df8c251f4ad69dd56e0295e567e9277b7e9624",
+      "availability": "Private archive; not distributed"
+    }
+  ],
+  "verification": "Recomputed all five count columns from 32 unique scene/seed records per arm; checked identical scene/seed sets across arms; recomputed medians. Source fingerprints identify retained artifacts, not public reproducibility."
+}
