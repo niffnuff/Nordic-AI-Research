@@ -1,0 +1,11 @@
+case,seed,metric,baseline,candidate
+scene01,14261036,floor_contact,0,0
+scene01,47609436,floor_contact,0,0
+scene01,62638482,floor_contact,0,0
+scene01,19372190,floor_contact,0,0
+scene01,39555295,floor_contact,1,0
+scene01,63196546,floor_contact,0,0
+scene01,58605311,floor_contact,0,0
+scene01,17564928,floor_contact,0,0
+scene01,10464156,floor_contact,0,1
+scene01,21727368,floor_contact,0,0
