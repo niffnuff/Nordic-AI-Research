@@ -14,7 +14,7 @@ What changes when we swap a model, merge its weights or rewrite a prompt? We pub
 
 ## Methods and tools
 
-Use the [study template](docs/study-template.md) to record the hypothesis, controls, exclusions and limitations. The [paired comparison tool](tools/paired.py) counts gains and regressions on matched trials. A model can fix five cases and break five others without changing its total score.
+See [how we review experiments for publication](docs/publication-review.md) for counting rules and examples. Use the [study template](docs/study-template.md) to record the hypothesis, controls, exclusions and limitations. The [paired comparison tool](tools/paired.py) counts gains and regressions on matched trials. A model can fix five cases and break five others without changing its total score.
 
 Run these commands from the repository root with Python 3.9 or later. No third-party packages are required.
 
