@@ -6,6 +6,7 @@ What changes when we swap a model, merge its weights or rewrite a prompt? We pub
 
 | Study | Sample | Main result |
 |---|---|---|
+| [NAR-003 · The same score, different failures](reports/003-archive.md) | [13 archived comparisons](data/archive-003.json) · [10 matched trials](data/paired-003.csv) | A timed intervention restored one missing action and lost another. Both arms scored 1/10. |
 | [NAR-002 · When a fix disappears under a control](reports/002-negative-results.md) | [60 observations and controls](reports/002-register.md) | A whitespace token reproduced 4/4 apparent fixes. Overall filtering hid 13/16 examples of reciprocal interaction in one recipe. |
 | [NAR-001 · Equal-weight blends](reports/001-equal-weight-blends.md) | 8 scenes × 4 seeds × 4 variants | Fable × Qwen reached the required ending more often (11/12 vs 7/12). Fewer complete outputs passed (9/32 vs 11/32). |
 
@@ -19,7 +20,7 @@ Run these commands from the repository root with Python 3.9 or later. No third-p
 
 ```sh
 python3 tools/paired.py              # CSV format and synthetic example
-python3 tools/paired.py scores.csv   # Supply your own matched scores
+python3 tools/paired.py data/paired-003.csv  # Recompute the NAR-003 comparison
 python3 -m unittest discover -s tools
 ```
 
@@ -31,4 +32,4 @@ Model merges and layer transfers, model migration, prompt sensitivity, image and
 
 ## Publication scope
 
-Reports distinguish observations from interpretations. Both studies withhold private inputs, generated passages, model weights, generation code and raw logs. Each report explains its limits on independent replication.
+Reports distinguish observations from interpretations. These studies withhold private inputs, generated passages, model weights, generation code and raw logs. Each report explains its limits on independent replication.
