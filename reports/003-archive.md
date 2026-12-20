@@ -2,7 +2,7 @@
 
 NAR-003 · Retrospective archive extension · 20 December 2026
 
-[Data](../data/archive-003.json) · [Ten paired trials](../data/paired-003.csv) · [Earlier review](002-negative-results.md)
+[Archive supplement](003-coverage.md) · [Data](../data/archive-003.json) · [Ten paired trials](../data/paired-003.csv) · [Earlier review](002-negative-results.md)
 
 In a scene with water on the floor, a character slips, catches herself and deliberately touches the floor. A model can describe all the water in the room and still skip that last action. We used the touch as a narrow test of whether an intervention preserved a specified action.
 
