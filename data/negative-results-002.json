@@ -1,0 +1,569 @@
+{
+  "report_id": "NAR-002",
+  "published": "2026-12-20",
+  "scope": "Retrospective case series. Overlapping records. Do not sum cohorts.",
+  "archive": {
+    "snapshot": "2026-12-18",
+    "files": 1260,
+    "versions": 1155,
+    "response_records": 22338,
+    "distinct_texts": 17270,
+    "hashes_checked": 5767,
+    "hash_mismatches": 0,
+    "spot_checks": 8,
+    "wrongful_rejection_count": null,
+    "range": "V115–V1473 with gaps",
+    "files_scanned": 28301,
+    "files_label": "distinct result file hashes"
+  },
+  "hybrid": {
+    "id": "V1351",
+    "order": [
+      "Fable",
+      "V1351"
+    ],
+    "scenes": 4,
+    "seeds_per_scene": 2,
+    "n_per_arm": 8,
+    "visible_reaction": [
+      8,
+      7
+    ],
+    "reciprocity": [
+      3,
+      1
+    ],
+    "physical_continuity": [
+      4,
+      1
+    ],
+    "correct_end": [
+      4,
+      4
+    ],
+    "reciprocity_and_overall_pass": [
+      0,
+      0
+    ]
+  },
+  "prompt_probe": {
+    "sha256": "4b9b93b5e02e6437501bc51ce25061330129c003c2ad1af02b9efd741447477d",
+    "seed": 771881,
+    "scenes": 1,
+    "order": [
+      "original",
+      "added instruction"
+    ],
+    "unit": "whitespace-separated strings excluding headings and separators",
+    "pairs": [
+      {
+        "arm": "Fable",
+        "ids": [
+          "V1564",
+          "V1669"
+        ],
+        "length": [
+          339,
+          327
+        ],
+        "speaker_prefix_lines": [
+          0,
+          9
+        ]
+      },
+      {
+        "arm": "Deckard 50%",
+        "ids": [
+          "V1568",
+          "V1670"
+        ],
+        "length": [
+          327,
+          332
+        ],
+        "speaker_prefix_lines": [
+          0,
+          0
+        ]
+      },
+      {
+        "arm": "Deckard 75%",
+        "ids": [
+          "V1569",
+          "V1671"
+        ],
+        "length": [
+          316,
+          412
+        ],
+        "speaker_prefix_lines": [
+          0,
+          0
+        ]
+      },
+      {
+        "arm": "V923",
+        "ids": [
+          "V1565",
+          "V1672"
+        ],
+        "length": [
+          420,
+          482
+        ],
+        "speaker_prefix_lines": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": 1,
+      "area": "Training",
+      "study": "A16/B16 → A32/B32",
+      "classification": "No gain",
+      "observation": "Each branch at each checkpoint scored 0/8 on rephrasings and 0/4 on training probes despite higher target-digit probability."
+    },
+    {
+      "id": 2,
+      "area": "Training",
+      "study": "Dense C4 → C6",
+      "classification": "Regression",
+      "observation": "1/16 to 0/16. C4 passed 0/4 training, 1/4 rephrased and 0/8 unseen probes."
+    },
+    {
+      "id": 3,
+      "area": "Training",
+      "study": "Signal gain",
+      "classification": "No gain",
+      "observation": "B and A+B each scored 0/8. The 5/5 oracle received a precomposed target direction and could not validate the router."
+    },
+    {
+      "id": 4,
+      "area": "Training",
+      "study": "Paired C",
+      "classification": "Proxy failure",
+      "observation": "Cross-entropy fell from 1.949283 to 1.143761. Free answers passed 0/10 unseen cases and followed 0/5 relevant changes."
+    },
+    {
+      "id": 5,
+      "area": "Training",
+      "study": "LINEAR, ONE, TWO",
+      "classification": "Confounded",
+      "observation": "Each passed 0/12 new and 0/12 training controls after two steps. ONE and TWO shared 12/12 logit fingerprints. Parameterizations also differed."
+    },
+    {
+      "id": 6,
+      "area": "Training",
+      "study": "Frozen block 28",
+      "classification": "No gain",
+      "observation": "Graft, old C and C disabled each scored 0/5. No optimization steps were taken."
+    },
+    {
+      "id": 7,
+      "area": "Training",
+      "study": "q8 → q7",
+      "classification": "Timing error",
+      "observation": "q8 acted after the first target logit and scored 0/8 held out. Earlier q7 placement restored access but scored 0/2 at each of two steps."
+    },
+    {
+      "id": 8,
+      "area": "Training",
+      "study": "q7 checkpoints 14 and 15",
+      "classification": "Censored",
+      "observation": "Each scored 0/8 on the same validation cases. Four completed incorrectly and four hit the cap at each checkpoint."
+    },
+    {
+      "id": 9,
+      "area": "Training",
+      "study": "q7 checkpoints 15 → 25",
+      "classification": "Censored",
+      "observation": "Training probes remained 0/8 with all capped. Most loss improvement concerned the start marker."
+    },
+    {
+      "id": 10,
+      "area": "Training",
+      "study": "O gain 16 and 1024",
+      "classification": "No gain",
+      "observation": "Free answers passed 0/6 and 0/2 respectively. Logit shifts did not establish selective use of B."
+    },
+    {
+      "id": 11,
+      "area": "Training",
+      "study": "Small B readers",
+      "classification": "Generalization gap",
+      "observation": "B and h+B each yielded 0/8 novel whole values despite 20/20 training fit. Serial B reached 28/28 on its own check."
+    },
+    {
+      "id": 12,
+      "area": "Training",
+      "study": "QGK 14 → 28",
+      "classification": "Regression",
+      "observation": "Development mapping fell from 6/8 to 5/8."
+    },
+    {
+      "id": 13,
+      "area": "Training",
+      "study": "QGK mixed checkpoint 30",
+      "classification": "Generalization gap",
+      "observation": "Training fit rose from 9/16 to 15/16. Development knowledge stayed at 3/8 and mapping fell from 6/8 to 5/8. Inherited items stayed at 10/10."
+    },
+    {
+      "id": 14,
+      "area": "Training",
+      "study": "Matched learning rates",
+      "classification": "Proxy failure",
+      "observation": "After eight further steps the higher rate had lower training loss but scored 4/8 versus 6/8 on development items."
+    },
+    {
+      "id": 15,
+      "area": "Training",
+      "study": "CP44 E1 → E2",
+      "classification": "Regression",
+      "observation": "8/8 to 4/8 on identical weights and questions. This tests an inference switch. Disabling trained adapters cannot substitute for training a separate control."
+    },
+    {
+      "id": 16,
+      "area": "Training",
+      "study": "Coverage and headers",
+      "classification": "No gain",
+      "observation": "Source checks stayed at 1/3 from checkpoint 8 to 16. Header balancing tied its parent at 6/8. A header swap leaked actions in 5/8."
+    },
+    {
+      "id": 17,
+      "area": "Numerics and layers",
+      "study": "F16 schedule",
+      "classification": "Repaired",
+      "observation": "Maximum error 0.701452 exceeded 0.001. F32 KV with microbatch 2 restored 72/72 numerical checks with zero maximum error."
+    },
+    {
+      "id": 18,
+      "area": "Numerics and layers",
+      "study": "Q8 gradient",
+      "classification": "Wrong direction",
+      "observation": "Predicted cross-entropy change −0.000013794 versus measured +0.003032361. Agreement between gradient calculations missed the quantized forward error."
+    },
+    {
+      "id": 19,
+      "area": "Numerics and layers",
+      "study": "F32 recovery",
+      "classification": "Partial repair",
+      "observation": "Native and directional derivative results differed by 0.146898%. First-digit accuracy remained 4/12."
+    },
+    {
+      "id": 20,
+      "area": "Numerics and layers",
+      "study": "Layer 28 source KV",
+      "classification": "Weak control separation",
+      "observation": "Random or unrelated controls often produced effects of similar size. Specific source transfer remains unproven."
+    },
+    {
+      "id": 21,
+      "area": "Numerics and layers",
+      "study": "E2 omissions",
+      "classification": "Regression",
+      "observation": "Actions omitted in 4/6 versus 0/6 with E2 off. Expanded series 8/24 versus 0/24. Do not add the two samples."
+    },
+    {
+      "id": 22,
+      "area": "Numerics and layers",
+      "study": "FFN39 opposite owner",
+      "classification": "Alternative explanation",
+      "observation": "Opposite-owner donors still recovered the recipient’s intended owner in 4/4 cases."
+    },
+    {
+      "id": 23,
+      "area": "Numerics and layers",
+      "study": "Whitespace control",
+      "classification": "Alternative explanation",
+      "observation": "One emitted whitespace token reproduced 4/4 saved recoveries. Donor-state transfer was unnecessary to reproduce the observation."
+    },
+    {
+      "id": 24,
+      "area": "Numerics and layers",
+      "study": "Layer 15 repeated attention B",
+      "classification": "Censored",
+      "observation": "4/4 outputs hit the token limit."
+    },
+    {
+      "id": 25,
+      "area": "Numerics and layers",
+      "study": "Layer 15 gain 0.25 BQ",
+      "classification": "Proxy failure",
+      "observation": "4/4 reached natural end of sequence. Overall improvement remained unestablished."
+    },
+    {
+      "id": 26,
+      "area": "Numerics and layers",
+      "study": "Layer 15 full block H",
+      "classification": "Regression",
+      "observation": "4/4 hit the cap, with repeated fragments and missing endings."
+    },
+    {
+      "id": 27,
+      "area": "Numerics and layers",
+      "study": "Duplicate 4, 12, 24 stock layers",
+      "classification": "Cost",
+      "observation": "About 81.8, 68.9 and 55.8 tokens/s versus 91.3 baseline. At 24 layers 2/4 capped. No accepted net gain."
+    },
+    {
+      "id": 28,
+      "area": "Numerics and layers",
+      "study": "Insert 4, 12, 24 donor layers",
+      "classification": "Cost",
+      "observation": "About 82.6, 69.3 and 56.1 tokens/s. At 24 layers 1/4 capped. No accepted quality gain."
+    },
+    {
+      "id": 29,
+      "area": "Numerics and layers",
+      "study": "Layer comparison protocol",
+      "classification": "Exposed cases",
+      "observation": "Both series reused four exposed cases. Cross-batch parity still failed despite passing cache and production checks."
+    },
+    {
+      "id": 30,
+      "area": "Prose and routing",
+      "study": "A3B checkpoint 8",
+      "classification": "Censored",
+      "observation": "Strict 2/10 unchanged. Fields fell from 21/48 to 12/48 as timeouts rose from 7 to 9. Incomplete artifact linkage prevents a final verdict."
+    },
+    {
+      "id": 31,
+      "area": "Prose and routing",
+      "study": "Curve64",
+      "classification": "Regression",
+      "observation": "A physical action became speech, the final line changed speaker and some outputs copied shorthand."
+    },
+    {
+      "id": 32,
+      "area": "Prose and routing",
+      "study": "Prose-first 8",
+      "classification": "Trade-off",
+      "observation": "Critical errors fell from 3/6 to 2/6 but a new attribution error appeared. Length compliance fell from 1/4 to 0/4."
+    },
+    {
+      "id": 33,
+      "area": "Prose and routing",
+      "study": "Prose-first 32",
+      "classification": "Trade-off",
+      "observation": "One action error disappeared. An unrequested exit and repeated dialogue appeared."
+    },
+    {
+      "id": 34,
+      "area": "Prose and routing",
+      "study": "Whittle 224 steps",
+      "classification": "Observed error",
+      "observation": "The first line disappeared and an unsupported voice recognition appeared."
+    },
+    {
+      "id": 35,
+      "area": "Prose and routing",
+      "study": "Serial finalization",
+      "classification": "Protocol change",
+      "observation": "Host 17/20 and specialist B 20/20 on matched inputs. Changing the final responder bypassed the latent C problem."
+    },
+    {
+      "id": 36,
+      "area": "Prose and routing",
+      "study": "Serial pilot",
+      "classification": "Overlap",
+      "observation": "23/24 fresh and 31/32 including eight reused items. Small perfect pilots cannot be counted again."
+    },
+    {
+      "id": 37,
+      "area": "Prose and routing",
+      "study": "Free A and layout",
+      "classification": "Protocol change",
+      "observation": "A passed 3/4. Layout stayed 7/8 after normalization. Whole-sequence selection reached 8/8 locally with a changed decoder."
+    },
+    {
+      "id": 38,
+      "area": "Prose and routing",
+      "study": "Facts before prose",
+      "classification": "No gain",
+      "observation": "Three matched follow-ups yielded 1/3 plain, 1/3 facts, 0/3 facts plus task. No complete pass."
+    },
+    {
+      "id": 39,
+      "area": "Prose and routing",
+      "study": "Long-form pilot",
+      "classification": "Proxy failure",
+      "observation": "116 writing calls. New whole questions 4/8, whole groups 0/2 and accepted longer proposals 0/2."
+    },
+    {
+      "id": 40,
+      "area": "Prose and routing",
+      "study": "V359, V360, V367",
+      "classification": "Unstable",
+      "observation": "Preferred hold duration and hybrid depended on scene and seed."
+    },
+    {
+      "id": 41,
+      "area": "Prose and routing",
+      "study": "V379, V380",
+      "classification": "Unstable",
+      "observation": "Hard and soft gates produced local gains and causal or state errors. No stable winner."
+    },
+    {
+      "id": 42,
+      "area": "Prose and routing",
+      "study": "V363 attribution",
+      "classification": "Proxy failure",
+      "observation": "Explainer 155 correct, 0 wrong, 1 unknown out of 156. Knowledge source 7 correct, 24 wrong, 125 unknown out of 156."
+    },
+    {
+      "id": 43,
+      "area": "Prose and routing",
+      "study": "V363 question intent",
+      "classification": "Observed error",
+      "observation": "77 preserved, 20 changed or missing and 11 unknown out of 108. Informed recipients acquired invented firsthand testimony in 16/24 cases."
+    },
+    {
+      "id": 44,
+      "area": "Prose and routing",
+      "study": "V368, V375",
+      "classification": "Insufficient evidence",
+      "observation": "Short suffixes and untrained or zero-initialized interfaces established mechanics only."
+    },
+    {
+      "id": 45,
+      "area": "Prose and routing",
+      "study": "Routing disabled",
+      "classification": "Cost accounting",
+      "observation": "Both donors still advanced. V379 and V380 also prefetched B context. Routing counts cannot establish compute saved."
+    },
+    {
+      "id": 46,
+      "area": "Evaluation",
+      "study": "V15",
+      "classification": "Insufficient evidence",
+      "observation": "Tied Fable on three legacy measures. Their definitions could not be fully recovered. The tie cannot settle narrative quality."
+    },
+    {
+      "id": 47,
+      "area": "Evaluation",
+      "study": "V1354 and V937",
+      "classification": "Overgeneralization",
+      "observation": "A weak 25% MLP blend in layers 12–19 was used to shelve a broader strategy. V931 used layers 8–23 and a different donor in 24–31."
+    },
+    {
+      "id": 48,
+      "area": "Evaluation",
+      "study": "V923 evaluated in V926",
+      "classification": "Filter effect",
+      "observation": "Reciprocity appeared in 13/16 before filtering. Overall acceptance was 0/16."
+    },
+    {
+      "id": 49,
+      "area": "Evaluation",
+      "study": "V931 evaluated in V942",
+      "classification": "Filter effect",
+      "observation": "Reciprocity 11/16 before and 0/16 after filtering. Physical chains 9/16 before and 3/16 after. Overall acceptance 4/16. V942 is an evaluation of V931."
+    },
+    {
+      "id": 50,
+      "area": "Evaluation",
+      "study": "Manual review",
+      "classification": "Confirmed faults",
+      "observation": "Examples included a changed physical trigger, changed intent and invented access to a sound. Filter bias does not invalidate every rejection."
+    },
+    {
+      "id": 51,
+      "area": "Evaluation",
+      "study": "Inkling",
+      "classification": "Censored",
+      "observation": "All 53 distinct relation responses used the token budget during reasoning. Semantic ability remained unmeasured."
+    },
+    {
+      "id": 52,
+      "area": "Evaluation",
+      "study": "Input projection",
+      "classification": "Unresolved",
+      "observation": "One instruction projection error was documented. No individual model rejection could be securely linked to it."
+    },
+    {
+      "id": 53,
+      "area": "Evaluation",
+      "study": "V1351",
+      "classification": "Regression",
+      "observation": "Physical continuity fell from 4/8 to 1/8. See report for all five measures."
+    },
+    {
+      "id": 54,
+      "area": "Evaluation",
+      "study": "V1564–V1565, V1568–V1569 and V1669–V1672",
+      "classification": "Sensitivity",
+      "observation": "An instruction change shifted length by −12 to +96 words depending on variant. No quality inference from length alone."
+    },
+    {
+      "id": 55,
+      "area": "Evaluation",
+      "study": "NAR-001 blends",
+      "classification": "Trade-off",
+      "observation": "Both blends passed 9/32 overall versus Fable 11/32. The Qwen blend improved exact endings from 7/12 to 11/12."
+    },
+    {
+      "id": 56,
+      "area": "Execution",
+      "study": "Curve128",
+      "classification": "Administrative block",
+      "observation": "A stale local reservation rule blocked execution despite reported available balance."
+    },
+    {
+      "id": 57,
+      "area": "Execution",
+      "study": "CP44 QK",
+      "classification": "Status error",
+      "observation": "A checkpoint was committed before a result-path and state error marked the attempt blocked."
+    },
+    {
+      "id": 58,
+      "area": "Execution",
+      "study": "Process wrappers",
+      "classification": "Recovered",
+      "observation": "Finished measurements were recovered while preserving historical error statuses."
+    },
+    {
+      "id": 59,
+      "area": "Execution",
+      "study": "Continuation wrapper",
+      "classification": "Recovered",
+      "observation": "Only 1/11 planned cases initially ran. Continuation covered the ten missing cases."
+    },
+    {
+      "id": 60,
+      "area": "Execution",
+      "study": "Source routing",
+      "classification": "Never admitted",
+      "observation": "Seven planned arms lacked engine IDs. CPU checks passed but the validator did not support the configuration."
+    }
+  ],
+  "execution": {
+    "dates": "2026-12-04/2026-12-07",
+    "attempts": 602,
+    "job_ids": 592,
+    "done": 544,
+    "blocked": 58
+  },
+  "decisions": {
+    "checkpoint_rejections": 6,
+    "supported_for_use_decision": 4,
+    "unresolved": 2,
+    "confirmed_wrong": 0
+  },
+  "sha256_prefixes": {
+    "execution": "3e0b49e0331aefb3",
+    "index": "7a814265cde8401e",
+    "decisions": "05ac785fa316ad74",
+    "layers": "2e58721a0d3f4a83",
+    "Curve64": "af808b1212c83357",
+    "prose_first8": "fcdde98e59e2ed89",
+    "prose_first32": "2e79e4d017ad",
+    "Whittle": "81c80706a575",
+    "A32": "e1ab7aac0b4f8ac7",
+    "B32": "ade9101f031f20be",
+    "q7_cp25_O": "5302bd518090290e"
+  }
+}
