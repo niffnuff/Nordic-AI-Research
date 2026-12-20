@@ -1,0 +1,348 @@
+{
+  "report_id": "NAR-003",
+  "date": "2026-12-20",
+  "scope": "Selected archived comparisons. Match only within series. Counts from retained assessments, no new grading.",
+  "studies": [
+    {
+      "study": "Coordinate maps v3/v4",
+      "checkpoint_sha256": "13bb37d147b0d014e7cd5b20a9ab8cb27bcc314f4b4cdffdac04375075e7d5f0",
+      "scenes": 2,
+      "seeds": 1,
+      "observations": [
+        {
+          "scene": "A",
+          "arm": "stock",
+          "alpha": 0,
+          "tokens": 537,
+          "eos": true,
+          "prefill_residual_ratio": 0,
+          "mean_decode_residual_ratio": 0
+        },
+        {
+          "scene": "A",
+          "arm": "bypass",
+          "alpha": 0,
+          "tokens": 537,
+          "eos": true,
+          "prefill_residual_ratio": 0,
+          "mean_decode_residual_ratio": 0
+        },
+        {
+          "scene": "A",
+          "arm": "v1",
+          "alpha": 0.04889070987701416,
+          "tokens": 547,
+          "eos": true,
+          "prefill_residual_ratio": 0.01113739050924778,
+          "mean_decode_residual_ratio": 0.01194946492353502
+        },
+        {
+          "scene": "A",
+          "arm": "repaired",
+          "alpha": 2.261429290638515,
+          "tokens": 426,
+          "eos": true,
+          "prefill_residual_ratio": 0.08266067504882812,
+          "mean_decode_residual_ratio": 0.09719041517552207
+        },
+        {
+          "scene": "A",
+          "arm": "recipient-control",
+          "alpha": 2.261429290638515,
+          "tokens": 726,
+          "eos": true,
+          "prefill_residual_ratio": 0.08266067504882812,
+          "mean_decode_residual_ratio": 0.09382543943051634
+        },
+        {
+          "scene": "B",
+          "arm": "stock",
+          "alpha": 0,
+          "tokens": 422,
+          "eos": true,
+          "prefill_residual_ratio": 0,
+          "mean_decode_residual_ratio": 0
+        },
+        {
+          "scene": "B",
+          "arm": "bypass",
+          "alpha": 0,
+          "tokens": 422,
+          "eos": true,
+          "prefill_residual_ratio": 0,
+          "mean_decode_residual_ratio": 0
+        },
+        {
+          "scene": "B",
+          "arm": "v1",
+          "alpha": 0.04889070987701416,
+          "tokens": 495,
+          "eos": true,
+          "prefill_residual_ratio": 0.01084882952272892,
+          "mean_decode_residual_ratio": 0.010697237759836109
+        },
+        {
+          "scene": "B",
+          "arm": "repaired",
+          "alpha": 2.261429290638515,
+          "tokens": 624,
+          "eos": true,
+          "prefill_residual_ratio": 0.07942227274179459,
+          "mean_decode_residual_ratio": 0.09380282108248907
+        },
+        {
+          "scene": "B",
+          "arm": "recipient-control",
+          "alpha": 2.261429290638515,
+          "tokens": 525,
+          "eos": true,
+          "prefill_residual_ratio": 0.07942227274179459,
+          "mean_decode_residual_ratio": 0.09420882663796194
+        },
+        {
+          "scene": "A",
+          "arm": "repaired-low-dose",
+          "alpha": 0.6784287871915544,
+          "tokens": 521,
+          "eos": true,
+          "prefill_residual_ratio": 0.024798201397061348,
+          "mean_decode_residual_ratio": 0.028741275777037327
+        },
+        {
+          "scene": "A",
+          "arm": "recipient-control-low-dose",
+          "alpha": 0.6784287871915544,
+          "tokens": 486,
+          "eos": true,
+          "prefill_residual_ratio": 0.024798201397061348,
+          "mean_decode_residual_ratio": 0.028323310532981587
+        }
+      ]
+    },
+    {
+      "study": "V86 forced Brilliance block 27",
+      "cases": 1,
+      "prefill_relative_rms": 0.02431,
+      "decode_mean_relative_rms": 0.02944,
+      "sampled_tokens_identical": true,
+      "logit_comparison_available": false
+    },
+    {
+      "study": "Projected return matrices",
+      "arms": [
+        "V593 Fable",
+        "V610 task arithmetic",
+        "V611 TIES",
+        "V612 SCE",
+        "V613 DARE-linear"
+      ],
+      "n_per_arm": 12,
+      "clean_interaction": [
+        5,
+        2,
+        1,
+        1,
+        1
+      ],
+      "baseline_source_errors": 3,
+      "intervention_source_error_range": [
+        8,
+        9
+      ]
+    },
+    {
+      "study": "V957–965 reader sample",
+      "arms": [
+        "Fable",
+        "projection",
+        "projection plus tuning"
+      ],
+      "n_per_arm": 6,
+      "clean": [
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "study": "V1569 output interpolation",
+      "arms": [
+        "V923",
+        "V1569"
+      ],
+      "n_per_arm": 6,
+      "interaction": [
+        5,
+        6
+      ],
+      "correct_end": [
+        4,
+        3
+      ],
+      "unsupported_escalation": [
+        2,
+        2
+      ]
+    },
+    {
+      "study": "V1596–1601",
+      "arms": [
+        "fixed 75%",
+        "pulse A",
+        "pulse B"
+      ],
+      "n_per_arm": 6,
+      "correct_end": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "study": "V1682",
+      "arms": [
+        "archived comparator",
+        "V1682"
+      ],
+      "n_per_arm": 5,
+      "prose_dialogue": [
+        3,
+        5
+      ],
+      "correct_end": [
+        4,
+        5
+      ],
+      "floor_contact": [
+        1,
+        1
+      ]
+    },
+    {
+      "study": "V1979–1982",
+      "arms": [
+        "V1979/1980",
+        "V1981/1982"
+      ],
+      "n_per_arm": 10,
+      "floor_contact": [
+        1,
+        0
+      ],
+      "correct_end": [
+        10,
+        10
+      ]
+    },
+    {
+      "study": "Selective residual return",
+      "arms": [
+        "V1985/1987 off",
+        "V1986/1988 on"
+      ],
+      "cases_per_arm": 44,
+      "scenes": 5,
+      "token_cap_hits": [
+        0,
+        1
+      ],
+      "floor_contact": {
+        "n": 10,
+        "pass": [
+          0,
+          0
+        ]
+      },
+      "correct_end": {
+        "n": 10,
+        "pass": [
+          10,
+          9
+        ]
+      },
+      "speakerphone_action": {
+        "n": 8,
+        "pass": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "study": "Timed attention, first panel",
+      "arms": [
+        "V1996 timed",
+        "V1997 constant",
+        "V1998 null",
+        "V1999 shuffled"
+      ],
+      "n_per_arm": 10,
+      "floor_contact": [
+        2,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "study": "Timed attention, second panel",
+      "arms": [
+        "V2000 timed",
+        "V2001 null",
+        "frozen integrated",
+        "Fable"
+      ],
+      "n_per_arm": 10,
+      "floor_contact": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "paired_csv": "paired-003.csv",
+      "baseline": "V2001",
+      "candidate": "V2000"
+    },
+    {
+      "study": "Normalized attention",
+      "arms": [
+        "V2004 first panel",
+        "V2005 second panel"
+      ],
+      "n_per_arm": 10,
+      "floor_contact": [
+        2,
+        1
+      ],
+      "token_cap_hits": [
+        0,
+        0
+      ]
+    },
+    {
+      "study": "V2249",
+      "outputs": 40,
+      "changed": 15,
+      "capped": 0,
+      "unit": "Attribution error counts in four tracked categories, category denominators unavailable. Do not sum.",
+      "before_after": [
+        [
+          8,
+          3
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          6,
+          5
+        ]
+      ]
+    }
+  ]
+}
